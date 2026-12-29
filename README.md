@@ -1,4 +1,4 @@
-# DETECTED BY ARMAGEDON
+# DETECTED BY ARMAGEDON (working on a fix) 
 
 # Steam Account Cleaner
 ## С помощью этой проги можно вычиститься так, что организаторы будут думать, что вы легенда, когда вы сисян 100 ранга
